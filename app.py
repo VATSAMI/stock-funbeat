@@ -25,6 +25,7 @@ def cached_fetch(ticker: str):
 
 
 st.title("📊 Stock FunBeat — Financial Forensics & Ratio Calculator")
+st.markdown("**Created by Amit Vats** • Educational Quantitative Screener")
 st.caption(DISCLAIMER_TEXT)
 
 mode = st.sidebar.radio(
