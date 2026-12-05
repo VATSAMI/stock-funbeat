@@ -900,7 +900,7 @@ def analyze_quarterly_and_sensitivity(sector_key: str, data: dict, custom_growth
                 else:
                     op_margins.append("-")
                     opm_nums.append(None)
-            q_rows.append((f"{op_label.split()[0]} Operating Margin %", op_margins))
+            margin_lbl = "EBIT Operating Margin %" if "Operating" in op_label else "EBITDA Margin %" q_rows.append((margin_lbl, op_margins))
 
     if any(v is not None for v in int_vals) and any(v is not None for v in op_vals):
         int_burden = []
