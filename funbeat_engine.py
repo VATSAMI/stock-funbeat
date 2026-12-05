@@ -1320,7 +1320,7 @@ def resolve_stock_metadata(query: str):
     return clean_q, clean_q, ""
 
 
-def build_single_stock_html(stock_label: str, sector_key: str, live_data: dict = None, eval_result: dict = None, forensics: dict = None, qtr_result: dict = None, manual_mcap_cr: float = None) -> str:
+def <div class="footer">Created by Amit Vats &bull; Stock FunBeat Quantitative Report &bull; Generated on {datetime.now().strftime('%d %b %Y, %I:%M %p')}</div>(stock_label: str, sector_key: str, live_data: dict = None, eval_result: dict = None, forensics: dict = None, qtr_result: dict = None, manual_mcap_cr: float = None) -> str:
     data = SECTOR_FUNDAMENTALS[sector_key]
     mcap_val = live_data.get("marketCap") if live_data else (manual_mcap_cr * 1e7 if manual_mcap_cr else None)
     curr = live_data.get("currency", "INR") if live_data else "INR"
